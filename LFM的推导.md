@@ -6,13 +6,8 @@ LFM是做矩阵分解用的，就是输入一个大的评分矩阵R
 
 ## 二、如何梯度下降求解
 
-$$
-\mathbf{V}_1 \times \mathbf{V}_2 =  \begin{vmatrix} 
-\mathbf{i} & \mathbf{j} & \mathbf{k} \\
-\frac{\partial X}{\partial u} &  \frac{\partial Y}{\partial u} & 0 \\
-\frac{\partial X}{\partial v} &  \frac{\partial Y}{\partial v} & 0 \\
-\end{vmatrix}
-$$
+公式						
+$$ L=\sum_{u=1}^m{\sum_{i=1}^n{(P_u^TQ_i-R_{ui})^2}}+\sum_{u=1}^m{\lambda|P_u|^2}+\sum_{i=1}^n{\lambda|Q_i|^2} $$
 
 
 ## 三、代码实现
